@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="preload" as="image" href="assets/media/logo/Heartland_RP_logo.png">
+  <title>Heartland Roleplay — RolePlay сервер по Red Dead Redemption 2</title>
+  <meta name="description" content="Уникальный RolePlay сервер по вселенной Red Dead Redemption 2. Создай свою историю на Диком Западе.">
+  <meta property="og:title" content="Heartland Roleplay">
+  <meta property="og:description" content="RolePlay сервер по Red Dead Redemption 2. Создай свою историю на Диком Западе.">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/media/favicons/favicon.ico" type="image/x-icon">
+  <link rel="icon" href="assets/media/favicons/favicon-32x32.png" type="image/png" sizes="32x32">
+  <link rel="icon" href="assets/media/favicons/favicon-16x16.png" type="image/png" sizes="16x16">
+  <link rel="apple-touch-icon" href="assets/media/favicons/apple-touch-icon.png" sizes="180x180">
+  <link rel="manifest" href="assets/media/favicons/site.webmanifest">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="notfound">
+  <div
+    class="fixed inset-0 z-[100] flex flex-col items-center justify-center bg-black transition-opacity duration-500 opacity-100"
+    aria-hidden="true"
+    data-preloader=""
+  >
+    <div class="flex flex-col items-center gap-8">
+      <img
+        src="assets/media/logo/Heartland_RP_logo.png"
+        alt="Heartland Roleplay"
+        class="h-14 w-14 animate-pulse rounded-full object-contain"
+      />
+      <div class="relative h-px w-60 overflow-hidden bg-white/10">
+        <span
+          class="absolute inset-y-0 left-0 bg-accent transition-[width] duration-150 ease-linear"
+          style="width: 0%"
+          data-preloader-progress=""
+        ></span>
+      </div>
+      <span class="font-display text-[10px] tracking-[0.5em] text-white/60 uppercase">Heartland Roleplay</span>
+    </div>
+  </div>
+  <div class="flex min-h-screen items-center justify-center bg-background px-4" data-page="notfound">
+    <div class="max-w-md text-center">
+      <h1 class="text-7xl font-bold text-foreground">404</h1>
+      <h2 class="mt-4 text-xl font-semibold text-foreground">Page not found</h2>
+      <p class="mt-2 text-sm text-muted-foreground">The page you're looking for doesn't exist or has been moved.</p>
+      <div class="mt-6">
+        <a
+          href="index.html"
+          class="inline-flex items-center justify-center rounded-md bg-primary px-4 py-2 text-sm font-medium text-primary-foreground transition-colors hover:bg-primary/90"
+          >Go home</a
+        >
+      </div>
+    </div>
+  </div>
+  <section
+    aria-label="Notifications alt+T"
+    tabindex="-1"
+    aria-live="polite"
+    aria-relevant="additions text"
+    aria-atomic="false"
+  ></section>
+<script>
+  window.setTimeout(() => {
+    const preloader = document.querySelector("[data-preloader]");
+    if (!preloader) return;
+    document.documentElement.style.overflow = "";
+    document.body.style.overflow = "";
+    preloader.remove();
+  }, 10000);
+</script>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

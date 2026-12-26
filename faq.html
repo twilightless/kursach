@@ -1,0 +1,1119 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="preload" as="image" href="assets/media/logo/Heartland_RP_logo.png">
+  <link rel="preload" as="image" href="assets/media/photo/FAQ/hero.png">
+  <title>FAQ — Heartland Roleplay</title>
+  <meta name="description" content="Ответы на популярные вопросы о сервере Heartland Roleplay: игровой процесс, правила, персонажи, экономика и технические вопросы.">
+  <meta property="og:title" content="FAQ — Heartland Roleplay">
+  <meta property="og:description" content="Ответы на ваши вопросы.">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/media/favicons/favicon.ico" type="image/x-icon">
+  <link rel="icon" href="assets/media/favicons/favicon-32x32.png" type="image/png" sizes="32x32">
+  <link rel="icon" href="assets/media/favicons/favicon-16x16.png" type="image/png" sizes="16x16">
+  <link rel="apple-touch-icon" href="assets/media/favicons/apple-touch-icon.png" sizes="180x180">
+  <link rel="manifest" href="assets/media/favicons/site.webmanifest">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="faq">
+  <div
+    class="fixed inset-0 z-[100] flex flex-col items-center justify-center bg-black transition-opacity duration-500 opacity-100"
+    aria-hidden="true"
+    data-preloader=""
+  >
+    <div class="flex flex-col items-center gap-8">
+      <img
+        src="assets/media/logo/Heartland_RP_logo.png"
+        alt="Heartland Roleplay"
+        class="h-14 w-14 animate-pulse rounded-full object-contain"
+      />
+      <div class="relative h-px w-60 overflow-hidden bg-white/10">
+        <span
+          class="absolute inset-y-0 left-0 bg-accent transition-[width] duration-150 ease-linear"
+          style="width: 0%"
+          data-preloader-progress=""
+        ></span>
+      </div>
+      <span class="font-display text-[10px] tracking-[0.5em] text-white/60 uppercase">Heartland Roleplay</span>
+    </div>
+  </div>
+  <!--$-->
+  <div class="min-h-screen overflow-x-hidden bg-background text-foreground" data-page="faq">
+    <header
+      class="fixed top-0 right-0 left-0 z-50 transition-all duration-500 pointer-events-none -translate-y-full opacity-0"
+      data-site-header=""
+    >
+      <div class="mx-auto flex max-w-[1400px] items-center justify-between gap-4 px-4 py-3 sm:px-6 md:px-8 md:py-4">
+        <a href="index.html" class="flex min-w-0 items-center gap-3"
+          ><img
+            src="assets/media/logo/Heartland_RP_logo.png"
+            alt="Heartland Roleplay"
+            class="h-9 w-9 shrink-0 rounded-full object-contain md:h-10 md:w-10"
+          /><span class="font-display text-[11px] leading-tight tracking-widest text-foreground md:text-[13px]"
+            >HEARTLAND<br />ROLEPLAY</span
+          ></a
+        >
+        <nav class="hidden items-center justify-center gap-6 lg:flex lg:gap-10">
+          <a
+            href="index.html"
+            class="group relative font-display text-[12px] tracking-[0.15em] uppercase transition-colors hover:text-accent lg:text-[13px] text-foreground/85"
+            >Главная<span
+              class="pointer-events-none absolute -bottom-2 left-0 h-[2px] bg-accent transition-all duration-300 ease-out w-0 group-hover:w-full"
+            ></span></a
+          ><a
+            href="rules.html"
+            class="group relative font-display text-[12px] tracking-[0.15em] uppercase transition-colors hover:text-accent lg:text-[13px] text-foreground/85"
+            >Правила<span
+              class="pointer-events-none absolute -bottom-2 left-0 h-[2px] bg-accent transition-all duration-300 ease-out w-0 group-hover:w-full"
+            ></span></a
+          ><a
+            href="how-to-start.html"
+            class="group relative font-display text-[12px] tracking-[0.15em] uppercase transition-colors hover:text-accent lg:text-[13px] text-foreground/85"
+            >Как начать<span
+              class="pointer-events-none absolute -bottom-2 left-0 h-[2px] bg-accent transition-all duration-300 ease-out w-0 group-hover:w-full"
+            ></span></a
+          ><a
+            href="developments-logs.html"
+            class="group relative font-display text-[12px] tracking-[0.15em] uppercase transition-colors hover:text-accent lg:text-[13px] text-foreground/85"
+            >Dev Logs<span
+              class="pointer-events-none absolute -bottom-2 left-0 h-[2px] bg-accent transition-all duration-300 ease-out w-0 group-hover:w-full"
+            ></span></a
+          ><a
+            href="kventy.html"
+            class="group relative font-display text-[12px] tracking-[0.15em] uppercase transition-colors hover:text-accent lg:text-[13px] text-foreground/85"
+            >Квенты<span
+              class="pointer-events-none absolute -bottom-2 left-0 h-[2px] bg-accent transition-all duration-300 ease-out w-0 group-hover:w-full"
+            ></span></a
+          ><a
+            class="group relative font-display text-[12px] tracking-[0.15em] uppercase transition-colors hover:text-accent lg:text-[13px] text-accent active"
+            href="faq.html"
+            data-status="active"
+            aria-current="page"
+            >FAQ<span
+              class="pointer-events-none absolute -bottom-2 left-0 h-[2px] bg-accent transition-all duration-300 ease-out w-full"
+            ></span
+          ></a>
+        </nav>
+        <div class="flex items-center gap-2 md:gap-3">
+          <button
+            type="button"
+            aria-label="Включить звук"
+            class="rounded-md p-2 text-foreground/80 transition-colors hover:text-accent"
+            data-sound-toggle=""
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              class="lucide lucide-volume-x h-5 w-5"
+              aria-hidden="true"
+            >
+              <path
+                d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z"
+              ></path>
+              <line x1="22" x2="16" y1="9" y2="15"></line>
+              <line x1="16" x2="22" y1="9" y2="15"></line>
+            </svg></button
+          ><a
+            href="https://discord.gg/c6FfWT5NAM"
+            target="_blank"
+            rel="noreferrer noopener"
+            class="hidden rounded-md bg-accent px-4 py-2 font-display text-[11px] tracking-[0.15em] text-accent-foreground uppercase transition-colors hover:bg-accent/90 lg:inline-block lg:px-5 lg:py-2.5 lg:text-[12px]"
+            >Начать играть</a
+          ><button
+            type="button"
+            aria-label="Открыть меню"
+            class="rounded-md p-2 text-foreground/80 transition-colors hover:text-accent lg:hidden"
+            data-menu-open=""
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              class="lucide lucide-menu h-6 w-6"
+              aria-hidden="true"
+            >
+              <path d="M4 5h16"></path>
+              <path d="M4 12h16"></path>
+              <path d="M4 19h16"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+    <div
+      class="fixed inset-0 z-[80] md:hidden transition-opacity duration-300 opacity-0 pointer-events-none"
+      data-mobile-menu=""
+    >
+      <div class="absolute inset-0 bg-black/95 backdrop-blur-md" data-menu-overlay=""></div>
+      <div class="relative flex h-full flex-col px-6 pt-6 pb-10">
+        <div class="flex justify-end">
+          <button
+            type="button"
+            aria-label="Закрыть меню"
+            class="rounded-md p-2 text-foreground/80 transition-colors hover:text-accent"
+            data-menu-close=""
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              class="lucide lucide-x h-6 w-6"
+              aria-hidden="true"
+            >
+              <path d="M18 6 6 18"></path>
+              <path d="m6 6 12 12"></path>
+            </svg>
+          </button>
+        </div>
+        <nav class="mt-8 flex flex-col gap-2">
+          <a
+            href="index.html"
+            style="
+              transition-delay: 0ms;
+              transform: translateX(-20px);
+              opacity: 0;
+              transition-property: opacity, transform, color;
+              transition-duration: 500ms;
+            "
+            class="block border-b border-white/5 py-4 font-display text-lg tracking-[0.2em] uppercase transition-colors text-foreground/85 hover:text-accent"
+            >Главная</a
+          ><a
+            href="rules.html"
+            style="
+              transition-delay: 0ms;
+              transform: translateX(-20px);
+              opacity: 0;
+              transition-property: opacity, transform, color;
+              transition-duration: 500ms;
+            "
+            class="block border-b border-white/5 py-4 font-display text-lg tracking-[0.2em] uppercase transition-colors text-foreground/85 hover:text-accent"
+            >Правила</a
+          ><a
+            href="how-to-start.html"
+            style="
+              transition-delay: 0ms;
+              transform: translateX(-20px);
+              opacity: 0;
+              transition-property: opacity, transform, color;
+              transition-duration: 500ms;
+            "
+            class="block border-b border-white/5 py-4 font-display text-lg tracking-[0.2em] uppercase transition-colors text-foreground/85 hover:text-accent"
+            >Как начать</a
+          ><a
+            href="developments-logs.html"
+            style="
+              transition-delay: 0ms;
+              transform: translateX(-20px);
+              opacity: 0;
+              transition-property: opacity, transform, color;
+              transition-duration: 500ms;
+            "
+            class="block border-b border-white/5 py-4 font-display text-lg tracking-[0.2em] uppercase transition-colors text-foreground/85 hover:text-accent"
+            >Dev Logs</a
+          ><a
+            href="kventy.html"
+            style="
+              transition-delay: 0ms;
+              transform: translateX(-20px);
+              opacity: 0;
+              transition-property: opacity, transform, color;
+              transition-duration: 500ms;
+            "
+            class="block border-b border-white/5 py-4 font-display text-lg tracking-[0.2em] uppercase transition-colors text-foreground/85 hover:text-accent"
+            >Квенты</a
+          ><a
+            class="block border-b border-white/5 py-4 font-display text-lg tracking-[0.2em] uppercase transition-colors text-accent active"
+            href="faq.html"
+            style="
+              transition-delay: 0ms;
+              transform: translateX(-20px);
+              opacity: 0;
+              transition-property: opacity, transform, color;
+              transition-duration: 500ms;
+            "
+            data-status="active"
+            aria-current="page"
+            >FAQ</a
+          >
+        </nav>
+        <div class="mt-auto">
+          <button
+            type="button"
+            class="inline-flex w-full items-center justify-center gap-3 rounded-md bg-accent px-6 py-4 font-display text-sm tracking-[0.15em] text-accent-foreground uppercase transition-colors hover:bg-accent/90"
+          >
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              class="h-4 w-4"
+            >
+              <path d="M12 3v12"></path>
+              <path d="m7 10 5 5 5-5"></path>
+              <path d="M5 21h14"></path></svg
+            >Начать играть
+          </button>
+        </div>
+      </div>
+    </div>
+    <section class="relative min-h-[100svh] w-full md:h-screen">
+      <div class="relative w-full overflow-hidden bg-placeholder h-full min-h-[100svh] md:min-h-0 md:h-screen">
+        <img
+          src="assets/media/photo/FAQ/hero.png"
+          alt=""
+          loading="eager"
+          decoding="async"
+          class="pointer-events-none absolute inset-0 h-full w-full object-cover select-none"
+          draggable="false"
+        />
+        <div
+          class="pointer-events-none absolute inset-x-0 bottom-0 h-96 bg-gradient-to-t from-black via-black/85 to-transparent md:h-80"
+        ></div>
+        <div
+          class="pointer-events-none absolute inset-y-0 left-0 w-full bg-gradient-to-r from-black/70 via-black/30 to-transparent md:w-[70%] md:from-black md:via-black/70"
+        ></div>
+        <canvas
+          aria-hidden="true"
+          class="pointer-events-none absolute inset-0 h-full w-full"
+          data-dust=""
+          data-density="30"
+        ></canvas>
+        <div class="absolute inset-0">
+          <div class="mx-auto flex h-full max-w-[1400px] flex-col justify-end px-5 pb-20 sm:px-8 md:pb-28">
+            <div
+              class="transition-[opacity,transform] duration-700 ease-out will-change-transform"
+              style="transition-delay: 60ms; transform: translate3d(0, 24px, 0); opacity: 0"
+              data-reveal=""
+            >
+              <nav
+                class="mb-6 flex flex-wrap items-center gap-2 font-display text-xs tracking-[0.2em] text-muted-foreground uppercase"
+              >
+                <a href="index.html" class="transition-colors hover:text-accent">Главная</a><span>/</span
+                ><span class="text-foreground">FAQ</span>
+              </nav>
+            </div>
+            <div
+              class="transition-[opacity,transform] duration-700 ease-out will-change-transform"
+              style="transition-delay: 140ms; transform: translate3d(0, 24px, 0); opacity: 0"
+              data-reveal=""
+            >
+              <p class="mb-4 font-display text-xs tracking-[0.3em] text-accent uppercase">FAQ</p>
+            </div>
+            <h1
+              class="mb-6 font-display text-4xl leading-[1.05] tracking-wide uppercase sm:text-5xl md:text-6xl lg:text-7xl"
+            >
+              <span class="" data-split=""
+                ><span class="inline-block whitespace-nowrap"
+                  ><span
+                    class="inline-block will-change-[transform,opacity,filter] transition-[transform,opacity,filter] duration-700 ease-out opacity-0 translate-y-[0.4em] blur-[6px]"
+                    style="transition-delay: 120ms"
+                    >О</span
+                  ><span
+                    class="inline-block will-change-[transform,opacity,filter] transition-[transform,opacity,filter] duration-700 ease-out opacity-0 translate-y-[0.4em] blur-[6px]"
+                    style="transition-delay: 150ms"
+                    >т</span
+                  ><span
+                    class="inline-block will-change-[transform,opacity,filter] transition-[transform,opacity,filter] duration-700 ease-out opacity-0 translate-y-[0.4em] blur-[6px]"
+                    style="transition-delay: 180ms"
+                    >в</span
+                  ><span
+                    class="inline-block will-change-[transform,opacity,filter] transition-[transform,opacity,filter] duration-700 ease-out opacity-0 translate-y-[0.4em] blur-[6px]"
+                    style="transition-delay: 210ms"
+                    >е</span
+                  ><span
+                    class="inline-block will-change-[transform,opacity,filter] transition-[transform,opacity,filter] duration-700 ease-out opacity-0 translate-y-[0.4em] blur-[6px]"
+                    style="transition-delay: 240ms"
+                    >т</span
+                  ><span
+                    class="inline-block will-change-[transform,opacity,filter] transition-[transform,opacity,filter] duration-700 ease-out opacity-0 translate-y-[0.4em] blur-[6px]"
+                    style="transition-delay: 270ms"
+                    >ы</span
+                  ></span
+                ><span> </span
+                ><span class="inline-block whitespace-nowrap"
+                  ><span
+                    class="inline-block will-change-[transform,opacity,filter] transition-[transform,opacity,filter] duration-700 ease-out opacity-0 translate-y-[0.4em] blur-[6px]"
+                    style="transition-delay: 300ms"
+                    >н</span
+                  ><span
+                    class="inline-block will-change-[transform,opacity,filter] transition-[transform,opacity,filter] duration-700 ease-out opacity-0 translate-y-[0.4em] blur-[6px]"
+                    style="transition-delay: 330ms"
+                    >а</span
+                  ></span
+                ><span> </span
+                ><span class="inline-block whitespace-nowrap"
+                  ><span
+                    class="inline-block will-change-[transform,opacity,filter] transition-[transform,opacity,filter] duration-700 ease-out opacity-0 translate-y-[0.4em] blur-[6px]"
+                    style="transition-delay: 360ms"
+                    >п</span
+                  ><span
+                    class="inline-block will-change-[transform,opacity,filter] transition-[transform,opacity,filter] duration-700 ease-out opacity-0 translate-y-[0.4em] blur-[6px]"
+                    style="transition-delay: 390ms"
+                    >о</span
+                  ><span
+                    class="inline-block will-change-[transform,opacity,filter] transition-[transform,opacity,filter] duration-700 ease-out opacity-0 translate-y-[0.4em] blur-[6px]"
+                    style="transition-delay: 420ms"
+                    >п</span
+                  ><span
+                    class="inline-block will-change-[transform,opacity,filter] transition-[transform,opacity,filter] duration-700 ease-out opacity-0 translate-y-[0.4em] blur-[6px]"
+                    style="transition-delay: 450ms"
+                    >у</span
+                  ><span
+                    class="inline-block will-change-[transform,opacity,filter] transition-[transform,opacity,filter] duration-700 ease-out opacity-0 translate-y-[0.4em] blur-[6px]"
+                    style="transition-delay: 480ms"
+                    >л</span
+                  ><span
+                    class="inline-block will-change-[transform,opacity,filter] transition-[transform,opacity,filter] duration-700 ease-out opacity-0 translate-y-[0.4em] blur-[6px]"
+                    style="transition-delay: 510ms"
+                    >я</span
+                  ><span
+                    class="inline-block will-change-[transform,opacity,filter] transition-[transform,opacity,filter] duration-700 ease-out opacity-0 translate-y-[0.4em] blur-[6px]"
+                    style="transition-delay: 540ms"
+                    >р</span
+                  ><span
+                    class="inline-block will-change-[transform,opacity,filter] transition-[transform,opacity,filter] duration-700 ease-out opacity-0 translate-y-[0.4em] blur-[6px]"
+                    style="transition-delay: 570ms"
+                    >н</span
+                  ><span
+                    class="inline-block will-change-[transform,opacity,filter] transition-[transform,opacity,filter] duration-700 ease-out opacity-0 translate-y-[0.4em] blur-[6px]"
+                    style="transition-delay: 600ms"
+                    >ы</span
+                  ><span
+                    class="inline-block will-change-[transform,opacity,filter] transition-[transform,opacity,filter] duration-700 ease-out opacity-0 translate-y-[0.4em] blur-[6px]"
+                    style="transition-delay: 630ms"
+                    >е</span
+                  ></span
+                ><span> </span
+                ><span class="inline-block whitespace-nowrap"
+                  ><span
+                    class="inline-block will-change-[transform,opacity,filter] transition-[transform,opacity,filter] duration-700 ease-out opacity-0 translate-y-[0.4em] blur-[6px]"
+                    style="transition-delay: 660ms"
+                    >в</span
+                  ><span
+                    class="inline-block will-change-[transform,opacity,filter] transition-[transform,opacity,filter] duration-700 ease-out opacity-0 translate-y-[0.4em] blur-[6px]"
+                    style="transition-delay: 690ms"
+                    >о</span
+                  ><span
+                    class="inline-block will-change-[transform,opacity,filter] transition-[transform,opacity,filter] duration-700 ease-out opacity-0 translate-y-[0.4em] blur-[6px]"
+                    style="transition-delay: 720ms"
+                    >п</span
+                  ><span
+                    class="inline-block will-change-[transform,opacity,filter] transition-[transform,opacity,filter] duration-700 ease-out opacity-0 translate-y-[0.4em] blur-[6px]"
+                    style="transition-delay: 750ms"
+                    >р</span
+                  ><span
+                    class="inline-block will-change-[transform,opacity,filter] transition-[transform,opacity,filter] duration-700 ease-out opacity-0 translate-y-[0.4em] blur-[6px]"
+                    style="transition-delay: 780ms"
+                    >о</span
+                  ><span
+                    class="inline-block will-change-[transform,opacity,filter] transition-[transform,opacity,filter] duration-700 ease-out opacity-0 translate-y-[0.4em] blur-[6px]"
+                    style="transition-delay: 810ms"
+                    >с</span
+                  ><span
+                    class="inline-block will-change-[transform,opacity,filter] transition-[transform,opacity,filter] duration-700 ease-out opacity-0 translate-y-[0.4em] blur-[6px]"
+                    style="transition-delay: 840ms"
+                    >ы</span
+                  ></span
+                ></span
+              >
+            </h1>
+            <div
+              class="transition-[opacity,transform] duration-700 ease-out will-change-transform"
+              style="transition-delay: 640ms; transform: translate3d(0, 24px, 0); opacity: 0"
+              data-reveal=""
+            >
+              <p class="max-w-xl text-sm leading-relaxed text-foreground/80">
+                Узнайте всё о сервере, правилах, персонажах, экономике и технических нюансах Heartland Roleplay.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="bg-black pt-12 pb-8 sm:pt-16">
+      <div class="mx-auto max-w-[1400px] px-5 md:px-8">
+        <div
+          class="transition-[opacity,transform] duration-700 ease-out will-change-transform"
+          style="transition-delay: 0ms; transform: translate3d(0, 24px, 0); opacity: 0"
+          data-reveal=""
+        >
+          <h2 class="mb-8 text-center font-display text-xl tracking-[0.15em] uppercase sm:text-2xl md:mb-10 md:text-3xl">
+            Категории вопросов
+          </h2>
+        </div>
+        <div class="grid grid-cols-2 gap-3 sm:grid-cols-3 md:gap-4 lg:grid-cols-6">
+          <div
+            class="transition-[opacity,transform] duration-700 ease-out will-change-transform"
+            style="transition-delay: 0ms; transform: translate3d(0, 24px, 0); opacity: 0"
+            data-reveal=""
+          >
+            <button
+              type="button"
+              class="group flex h-full w-full flex-col items-center gap-3 rounded-xl border p-4 text-center transition-all sm:p-6 border-accent bg-accent/5"
+              data-faq-category="gameplay"
+            >
+              <span class="flex size-10 shrink-0 items-center justify-center sm:size-12"
+                ><svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="lucide lucide-swords block size-8 shrink-0 transition-colors sm:size-10 text-accent"
+                  aria-hidden="true"
+                >
+                  <polyline points="14.5 17.5 3 6 3 3 6 3 17.5 14.5"></polyline>
+                  <line x1="13" x2="19" y1="19" y2="13"></line>
+                  <line x1="16" x2="20" y1="16" y2="20"></line>
+                  <line x1="19" x2="21" y1="21" y2="19"></line>
+                  <polyline points="14.5 6.5 18 3 21 3 21 6 17.5 9.5"></polyline>
+                  <line x1="5" x2="9" y1="14" y2="18"></line>
+                  <line x1="7" x2="4" y1="17" y2="20"></line>
+                  <line x1="3" x2="5" y1="19" y2="21"></line></svg></span
+              ><span class="font-display text-[11px] leading-tight tracking-[0.15em] uppercase sm:text-xs"
+                >Игровой процесс</span
+              ><span class="text-[11px] text-foreground/60"
+                >8<!-- -->
+                вопросов</span
+              >
+            </button>
+          </div>
+          <div
+            class="transition-[opacity,transform] duration-700 ease-out will-change-transform"
+            style="transition-delay: 80ms; transform: translate3d(0, 24px, 0); opacity: 0"
+            data-reveal=""
+          >
+            <button
+              type="button"
+              class="group flex h-full w-full flex-col items-center gap-3 rounded-xl border p-4 text-center transition-all sm:p-6 border-white/5 bg-[#111112] hover:border-accent/40"
+              data-faq-category="rules"
+            >
+              <span class="flex size-10 shrink-0 items-center justify-center sm:size-12"
+                ><svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="lucide lucide-file-text block size-8 shrink-0 transition-colors sm:size-10 text-accent/80 group-hover:text-accent"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"
+                  ></path>
+                  <path d="M14 2v5a1 1 0 0 0 1 1h5"></path>
+                  <path d="M10 9H8"></path>
+                  <path d="M16 13H8"></path>
+                  <path d="M16 17H8"></path></svg></span
+              ><span class="font-display text-[11px] leading-tight tracking-[0.15em] uppercase sm:text-xs">Правила</span
+              ><span class="text-[11px] text-foreground/60"
+                >0<!-- -->
+                вопросов</span
+              >
+            </button>
+          </div>
+          <div
+            class="transition-[opacity,transform] duration-700 ease-out will-change-transform"
+            style="transition-delay: 160ms; transform: translate3d(0, 24px, 0); opacity: 0"
+            data-reveal=""
+          >
+            <button
+              type="button"
+              class="group flex h-full w-full flex-col items-center gap-3 rounded-xl border p-4 text-center transition-all sm:p-6 border-white/5 bg-[#111112] hover:border-accent/40"
+              data-faq-category="characters"
+            >
+              <span class="flex size-10 shrink-0 items-center justify-center sm:size-12"
+                ><svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="lucide lucide-user block size-8 shrink-0 transition-colors sm:size-10 text-accent/80 group-hover:text-accent"
+                  aria-hidden="true"
+                >
+                  <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"></path>
+                  <circle cx="12" cy="7" r="4"></circle></svg></span
+              ><span class="font-display text-[11px] leading-tight tracking-[0.15em] uppercase sm:text-xs"
+                >Персонажи и квенты</span
+              ><span class="text-[11px] text-foreground/60"
+                >0<!-- -->
+                вопросов</span
+              >
+            </button>
+          </div>
+          <div
+            class="transition-[opacity,transform] duration-700 ease-out will-change-transform"
+            style="transition-delay: 240ms; transform: translate3d(0, 24px, 0); opacity: 0"
+            data-reveal=""
+          >
+            <button
+              type="button"
+              class="group flex h-full w-full flex-col items-center gap-3 rounded-xl border p-4 text-center transition-all sm:p-6 border-white/5 bg-[#111112] hover:border-accent/40"
+              data-faq-category="tech"
+            >
+              <span class="flex size-10 shrink-0 items-center justify-center sm:size-12"
+                ><svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="lucide lucide-settings block size-8 shrink-0 transition-colors sm:size-10 text-accent/80 group-hover:text-accent"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M9.671 4.136a2.34 2.34 0 0 1 4.659 0 2.34 2.34 0 0 0 3.319 1.915 2.34 2.34 0 0 1 2.33 4.033 2.34 2.34 0 0 0 0 3.831 2.34 2.34 0 0 1-2.33 4.033 2.34 2.34 0 0 0-3.319 1.915 2.34 2.34 0 0 1-4.659 0 2.34 2.34 0 0 0-3.32-1.915 2.34 2.34 0 0 1-2.33-4.033 2.34 2.34 0 0 0 0-3.831A2.34 2.34 0 0 1 6.35 6.051a2.34 2.34 0 0 0 3.319-1.915"
+                  ></path>
+                  <circle cx="12" cy="12" r="3"></circle></svg></span
+              ><span class="font-display text-[11px] leading-tight tracking-[0.15em] uppercase sm:text-xs"
+                >Технические вопросы</span
+              ><span class="text-[11px] text-foreground/60"
+                >0<!-- -->
+                вопросов</span
+              >
+            </button>
+          </div>
+          <div
+            class="transition-[opacity,transform] duration-700 ease-out will-change-transform"
+            style="transition-delay: 320ms; transform: translate3d(0, 24px, 0); opacity: 0"
+            data-reveal=""
+          >
+            <button
+              type="button"
+              class="group flex h-full w-full flex-col items-center gap-3 rounded-xl border p-4 text-center transition-all sm:p-6 border-white/5 bg-[#111112] hover:border-accent/40"
+              data-faq-category="economy"
+            >
+              <span class="flex size-10 shrink-0 items-center justify-center sm:size-12"
+                ><svg
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                  class="block size-8 shrink-0 transition-colors sm:size-10 text-accent/80 group-hover:text-accent"
+                >
+                  <path
+                    d="M12.785 16.24c-5.28 0-8.44-3.62-8.57-9.65h2.66c.088 4.42 2.05 6.29 3.6 6.68v-6.68h2.52v3.83c1.51-.16 3.1-1.88 3.63-3.83h2.51c-.4 2.4-2.12 4.12-3.35 4.83 1.23.58 3.19 2.08 3.94 4.82h-2.76c-.59-1.83-2.03-3.24-3.97-3.43v3.43h-.21z"
+                  ></path></svg></span
+              ><span class="font-display text-[11px] leading-tight tracking-[0.15em] uppercase sm:text-xs">Экономика</span
+              ><span class="text-[11px] text-foreground/60"
+                >0<!-- -->
+                вопросов</span
+              >
+            </button>
+          </div>
+          <div
+            class="transition-[opacity,transform] duration-700 ease-out will-change-transform"
+            style="transition-delay: 400ms; transform: translate3d(0, 24px, 0); opacity: 0"
+            data-reveal=""
+          >
+            <button
+              type="button"
+              class="group flex h-full w-full flex-col items-center gap-3 rounded-xl border p-4 text-center transition-all sm:p-6 border-white/5 bg-[#111112] hover:border-accent/40"
+              data-faq-category="other"
+            >
+              <span class="flex size-10 shrink-0 items-center justify-center sm:size-12"
+                ><svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="lucide lucide-message-square block size-8 shrink-0 transition-colors sm:size-10 text-accent/80 group-hover:text-accent"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z"
+                  ></path></svg></span
+              ><span class="font-display text-[11px] leading-tight tracking-[0.15em] uppercase sm:text-xs">Другое</span
+              ><span class="text-[11px] text-foreground/60"
+                >0<!-- -->
+                вопросов</span
+              >
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="bg-black pt-8 pb-20">
+      <div class="mx-auto max-w-[1400px] px-5 md:px-8">
+        <div
+          class="transition-[opacity,transform] duration-700 ease-out will-change-transform"
+          style="transition-delay: 0ms; transform: translate3d(0, 24px, 0); opacity: 0"
+          data-reveal=""
+        >
+          <h2 class="mb-8 font-display text-xl tracking-[0.15em] uppercase sm:text-2xl md:text-3xl" data-faq-heading="">
+            Игровой процесс
+          </h2>
+        </div>
+        <div data-faq-content="">
+          <ul class="flex flex-col gap-3">
+            <div
+              class="transition-[opacity,transform] duration-700 ease-out will-change-transform"
+              style="transition-delay: 0ms; transform: translate3d(0, 24px, 0); opacity: 0"
+              data-reveal=""
+            >
+              <li data-faq-item="">
+                <button
+                  type="button"
+                  class="flex w-full items-center gap-4 rounded-xl border bg-[#111112] px-4 py-4 text-left transition-colors sm:gap-6 sm:px-6 sm:py-5 border-accent/50"
+                >
+                  <span class="font-display text-xl text-accent tabular-nums sm:text-2xl md:text-3xl">01</span
+                  ><span class="flex-1 font-display text-sm tracking-[0.12em] uppercase md:text-base"
+                    >Как начать играть на сервере?</span
+                  ><svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    class="lucide lucide-chevron-down h-5 w-5 shrink-0 text-accent transition-transform duration-300 rotate-180"
+                    aria-hidden="true"
+                  >
+                    <path d="m6 9 6 6 6-6"></path>
+                  </svg>
+                </button>
+                <div class="grid transition-all duration-300 ease-out mt-2 grid-rows-[1fr] opacity-100">
+                  <div class="overflow-hidden">
+                    <div
+                      class="rounded-xl border border-white/5 bg-[#0d0d0e] px-4 py-4 pl-14 text-sm leading-relaxed text-foreground/80 sm:px-6 sm:py-5 sm:pl-20"
+                    >
+                      Купи оригинальную Red Dead Redemption 2, установи RedM, ознакомься с правилами, заполни квенту и
+                      подключайся к серверу. Подробная инструкция — на странице «Как начать».
+                    </div>
+                  </div>
+                </div>
+              </li>
+            </div>
+            <div
+              class="transition-[opacity,transform] duration-700 ease-out will-change-transform"
+              style="transition-delay: 60ms; transform: translate3d(0, 24px, 0); opacity: 0"
+              data-reveal=""
+            >
+              <li data-faq-item="">
+                <button
+                  type="button"
+                  class="flex w-full items-center gap-4 rounded-xl border bg-[#111112] px-4 py-4 text-left transition-colors sm:gap-6 sm:px-6 sm:py-5 border-white/5 hover:border-white/15"
+                >
+                  <span class="font-display text-xl text-accent tabular-nums sm:text-2xl md:text-3xl">02</span
+                  ><span class="flex-1 font-display text-sm tracking-[0.12em] uppercase md:text-base"
+                    >Нужен ли мне лицензионный Red Dead Redemption 2?</span
+                  ><svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    class="lucide lucide-chevron-down h-5 w-5 shrink-0 text-accent transition-transform duration-300"
+                    aria-hidden="true"
+                  >
+                    <path d="m6 9 6 6 6-6"></path>
+                  </svg>
+                </button>
+                <div class="grid transition-all duration-300 ease-out grid-rows-[0fr] opacity-0">
+                  <div class="overflow-hidden">
+                    <div
+                      class="rounded-xl border border-white/5 bg-[#0d0d0e] px-4 py-4 pl-14 text-sm leading-relaxed text-foreground/80 sm:px-6 sm:py-5 sm:pl-20"
+                    >
+                      Да. Для игры на нашем сервере требуется оригинальная копия Red Dead Redemption 2 в Rockstar Games
+                      Launcher, Steam или Epic Games Store.
+                    </div>
+                  </div>
+                </div>
+              </li>
+            </div>
+            <div
+              class="transition-[opacity,transform] duration-700 ease-out will-change-transform"
+              style="transition-delay: 120ms; transform: translate3d(0, 24px, 0); opacity: 0"
+              data-reveal=""
+            >
+              <li data-faq-item="">
+                <button
+                  type="button"
+                  class="flex w-full items-center gap-4 rounded-xl border bg-[#111112] px-4 py-4 text-left transition-colors sm:gap-6 sm:px-6 sm:py-5 border-white/5 hover:border-white/15"
+                >
+                  <span class="font-display text-xl text-accent tabular-nums sm:text-2xl md:text-3xl">03</span
+                  ><span class="flex-1 font-display text-sm tracking-[0.12em] uppercase md:text-base"
+                    >Как создать персонажа?</span
+                  ><svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    class="lucide lucide-chevron-down h-5 w-5 shrink-0 text-accent transition-transform duration-300"
+                    aria-hidden="true"
+                  >
+                    <path d="m6 9 6 6 6-6"></path>
+                  </svg>
+                </button>
+                <div class="grid transition-all duration-300 ease-out grid-rows-[0fr] opacity-0">
+                  <div class="overflow-hidden">
+                    <div
+                      class="rounded-xl border border-white/5 bg-[#0d0d0e] px-4 py-4 pl-14 text-sm leading-relaxed text-foreground/80 sm:px-6 sm:py-5 sm:pl-20"
+                    >
+                      После подключения к серверу заполни анкету, придумай внешний вид и напиши квенту. После одобрения
+                      администрацией персонаж будет активирован.
+                    </div>
+                  </div>
+                </div>
+              </li>
+            </div>
+            <div
+              class="transition-[opacity,transform] duration-700 ease-out will-change-transform"
+              style="transition-delay: 180ms; transform: translate3d(0, 24px, 0); opacity: 0"
+              data-reveal=""
+            >
+              <li data-faq-item="">
+                <button
+                  type="button"
+                  class="flex w-full items-center gap-4 rounded-xl border bg-[#111112] px-4 py-4 text-left transition-colors sm:gap-6 sm:px-6 sm:py-5 border-white/5 hover:border-white/15"
+                >
+                  <span class="font-display text-xl text-accent tabular-nums sm:text-2xl md:text-3xl">04</span
+                  ><span class="flex-1 font-display text-sm tracking-[0.12em] uppercase md:text-base"
+                    >Что такое квента и зачем она нужна?</span
+                  ><svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    class="lucide lucide-chevron-down h-5 w-5 shrink-0 text-accent transition-transform duration-300"
+                    aria-hidden="true"
+                  >
+                    <path d="m6 9 6 6 6-6"></path>
+                  </svg>
+                </button>
+                <div class="grid transition-all duration-300 ease-out grid-rows-[0fr] opacity-0">
+                  <div class="overflow-hidden">
+                    <div
+                      class="rounded-xl border border-white/5 bg-[#0d0d0e] px-4 py-4 pl-14 text-sm leading-relaxed text-foreground/80 sm:px-6 sm:py-5 sm:pl-20"
+                    >
+                      Квента — это история твоего персонажа. Она задаёт мотивацию, прошлое и характер, помогает
+                      погрузиться в мир и делает отыгрыш интереснее.
+                    </div>
+                  </div>
+                </div>
+              </li>
+            </div>
+            <div
+              class="transition-[opacity,transform] duration-700 ease-out will-change-transform"
+              style="transition-delay: 240ms; transform: translate3d(0, 24px, 0); opacity: 0"
+              data-reveal=""
+            >
+              <li data-faq-item="">
+                <button
+                  type="button"
+                  class="flex w-full items-center gap-4 rounded-xl border bg-[#111112] px-4 py-4 text-left transition-colors sm:gap-6 sm:px-6 sm:py-5 border-white/5 hover:border-white/15"
+                >
+                  <span class="font-display text-xl text-accent tabular-nums sm:text-2xl md:text-3xl">05</span
+                  ><span class="flex-1 font-display text-sm tracking-[0.12em] uppercase md:text-base"
+                    >Можно ли играть с друзьями?</span
+                  ><svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    class="lucide lucide-chevron-down h-5 w-5 shrink-0 text-accent transition-transform duration-300"
+                    aria-hidden="true"
+                  >
+                    <path d="m6 9 6 6 6-6"></path>
+                  </svg>
+                </button>
+                <div class="grid transition-all duration-300 ease-out grid-rows-[0fr] opacity-0">
+                  <div class="overflow-hidden">
+                    <div
+                      class="rounded-xl border border-white/5 bg-[#0d0d0e] px-4 py-4 pl-14 text-sm leading-relaxed text-foreground/80 sm:px-6 sm:py-5 sm:pl-20"
+                    >
+                      Конечно. Ты можешь заранее договориться о совместной истории, создать банду или семью — сервер
+                      поощряет глубокие групповые сюжеты.
+                    </div>
+                  </div>
+                </div>
+              </li>
+            </div>
+            <div
+              class="transition-[opacity,transform] duration-700 ease-out will-change-transform"
+              style="transition-delay: 300ms; transform: translate3d(0, 24px, 0); opacity: 0"
+              data-reveal=""
+            >
+              <li data-faq-item="">
+                <button
+                  type="button"
+                  class="flex w-full items-center gap-4 rounded-xl border bg-[#111112] px-4 py-4 text-left transition-colors sm:gap-6 sm:px-6 sm:py-5 border-white/5 hover:border-white/15"
+                >
+                  <span class="font-display text-xl text-accent tabular-nums sm:text-2xl md:text-3xl">06</span
+                  ><span class="flex-1 font-display text-sm tracking-[0.12em] uppercase md:text-base"
+                    >Как заработать деньги на сервере?</span
+                  ><svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    class="lucide lucide-chevron-down h-5 w-5 shrink-0 text-accent transition-transform duration-300"
+                    aria-hidden="true"
+                  >
+                    <path d="m6 9 6 6 6-6"></path>
+                  </svg>
+                </button>
+                <div class="grid transition-all duration-300 ease-out grid-rows-[0fr] opacity-0">
+                  <div class="overflow-hidden">
+                    <div
+                      class="rounded-xl border border-white/5 bg-[#0d0d0e] px-4 py-4 pl-14 text-sm leading-relaxed text-foreground/80 sm:px-6 sm:py-5 sm:pl-20"
+                    >
+                      Работа, ремёсла, охота, торговля, отыгрыш профессий и участие в сюжетных событиях — всё это приносит
+                      внутриигровой доход.
+                    </div>
+                  </div>
+                </div>
+              </li>
+            </div>
+            <div
+              class="transition-[opacity,transform] duration-700 ease-out will-change-transform"
+              style="transition-delay: 360ms; transform: translate3d(0, 24px, 0); opacity: 0"
+              data-reveal=""
+            >
+              <li data-faq-item="">
+                <button
+                  type="button"
+                  class="flex w-full items-center gap-4 rounded-xl border bg-[#111112] px-4 py-4 text-left transition-colors sm:gap-6 sm:px-6 sm:py-5 border-white/5 hover:border-white/15"
+                >
+                  <span class="font-display text-xl text-accent tabular-nums sm:text-2xl md:text-3xl">07</span
+                  ><span class="flex-1 font-display text-sm tracking-[0.12em] uppercase md:text-base"
+                    >Что будет за нарушение правил?</span
+                  ><svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    class="lucide lucide-chevron-down h-5 w-5 shrink-0 text-accent transition-transform duration-300"
+                    aria-hidden="true"
+                  >
+                    <path d="m6 9 6 6 6-6"></path>
+                  </svg>
+                </button>
+                <div class="grid transition-all duration-300 ease-out grid-rows-[0fr] opacity-0">
+                  <div class="overflow-hidden">
+                    <div
+                      class="rounded-xl border border-white/5 bg-[#0d0d0e] px-4 py-4 pl-14 text-sm leading-relaxed text-foreground/80 sm:px-6 sm:py-5 sm:pl-20"
+                    >
+                      В зависимости от тяжести — предупреждение, временный или постоянный бан. Все решения фиксируются
+                      администрацией.
+                    </div>
+                  </div>
+                </div>
+              </li>
+            </div>
+            <div
+              class="transition-[opacity,transform] duration-700 ease-out will-change-transform"
+              style="transition-delay: 420ms; transform: translate3d(0, 24px, 0); opacity: 0"
+              data-reveal=""
+            >
+              <li data-faq-item="">
+                <button
+                  type="button"
+                  class="flex w-full items-center gap-4 rounded-xl border bg-[#111112] px-4 py-4 text-left transition-colors sm:gap-6 sm:px-6 sm:py-5 border-white/5 hover:border-white/15"
+                >
+                  <span class="font-display text-xl text-accent tabular-nums sm:text-2xl md:text-3xl">08</span
+                  ><span class="flex-1 font-display text-sm tracking-[0.12em] uppercase md:text-base"
+                    >Есть ли вайпы на сервере?</span
+                  ><svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    class="lucide lucide-chevron-down h-5 w-5 shrink-0 text-accent transition-transform duration-300"
+                    aria-hidden="true"
+                  >
+                    <path d="m6 9 6 6 6-6"></path>
+                  </svg>
+                </button>
+                <div class="grid transition-all duration-300 ease-out grid-rows-[0fr] opacity-0">
+                  <div class="overflow-hidden">
+                    <div
+                      class="rounded-xl border border-white/5 bg-[#0d0d0e] px-4 py-4 pl-14 text-sm leading-relaxed text-foreground/80 sm:px-6 sm:py-5 sm:pl-20"
+                    >
+                      Мы не проводим регулярные вайпы прогресса. Ресеты возможны только в крайних случаях и заранее
+                      анонсируются.
+                    </div>
+                  </div>
+                </div>
+              </li>
+            </div>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <footer class="border-t border-border/70 bg-background">
+      <div
+        class="mx-auto grid max-w-[1400px] grid-cols-1 gap-8 px-5 py-8 sm:grid-cols-2 md:px-8 md:py-6 lg:grid-cols-[1.3fr_1fr_1fr_1.5fr]"
+      >
+        <div class="flex items-start gap-3">
+          <img
+            src="assets/media/logo/Heartland_RP_logo.png"
+            alt="Heartland Roleplay"
+            class="h-10 w-10 shrink-0 rounded-full object-contain"
+          /><span class="font-display text-[13px] leading-tight tracking-widest text-foreground"
+            >HEARTLAND<br />ROLEPLAY</span
+          >
+        </div>
+        <div>
+          <h4 class="mb-3 font-display text-xs tracking-[0.2em] text-foreground uppercase">Навигация</h4>
+          <ul class="space-y-1.5 text-sm text-muted-foreground">
+            <li><a href="index.html" class="transition-colors hover:text-accent">Главная</a></li>
+            <li><a href="rules.html" class="transition-colors hover:text-accent">Правила</a></li>
+            <li><a href="how-to-start.html" class="transition-colors hover:text-accent">Как Начать</a></li>
+            <li><a href="developments-logs.html" class="transition-colors hover:text-accent">Dev Logs</a></li>
+            <li><a href="kventy.html" class="transition-colors hover:text-accent">Квенты</a></li>
+            <li>
+              <a
+                class="transition-colors hover:text-accent active"
+                href="faq.html"
+                data-status="active"
+                aria-current="page"
+                >FAQ</a
+              >
+            </li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="mb-3 font-display text-xs tracking-[0.2em] text-foreground uppercase">Сообщество</h4>
+          <div class="flex items-center gap-3 text-muted-foreground sm:gap-4">
+            <a
+              href="https://discord.gg/c6FfWT5NAM"
+              aria-label="Discord"
+              class="inline-flex size-11 shrink-0 items-center justify-center leading-none transition-all hover:scale-110 hover:text-accent"
+              ><svg viewBox="0 0 24 24" fill="currentColor" class="block size-8 shrink-0">
+                <path
+                  d="M20.317 4.369A19.79 19.79 0 0 0 16.558 3.2a.075.075 0 0 0-.079.037c-.34.607-.719 1.396-.984 2.02a18.28 18.28 0 0 0-5.487 0 12.51 12.51 0 0 0-.995-2.02.077.077 0 0 0-.079-.037A19.74 19.74 0 0 0 5.174 4.37a.07.07 0 0 0-.032.028C1.533 9.79.554 15.062 1.03 20.27a.083.083 0 0 0 .031.056 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028 14.2 14.2 0 0 0 1.226-1.994.076.076 0 0 0-.042-.106 13.1 13.1 0 0 1-1.872-.892.077.077 0 0 1-.008-.128c.126-.094.252-.192.372-.291a.074.074 0 0 1 .078-.01c3.927 1.793 8.18 1.793 12.061 0a.074.074 0 0 1 .079.009c.12.099.246.198.373.292a.077.077 0 0 1-.006.128 12.3 12.3 0 0 1-1.873.891.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.029 19.84 19.84 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-6.02-.838-11.25-3.548-15.873a.061.061 0 0 0-.031-.03zM8.02 17.104c-1.183 0-2.157-1.086-2.157-2.42s.955-2.42 2.157-2.42c1.21 0 2.176 1.096 2.157 2.42 0 1.334-.955 2.42-2.157 2.42zm7.975 0c-1.183 0-2.157-1.086-2.157-2.42s.955-2.42 2.157-2.42c1.21 0 2.176 1.096 2.157 2.42 0 1.334-.946 2.42-2.157 2.42z"
+                ></path></svg></a
+            ><a
+              href="https://vk.com/heartlandrprdr2"
+              aria-label="ВКонтакте"
+              class="inline-flex size-11 shrink-0 items-center justify-center leading-none transition-all hover:scale-110 hover:text-accent"
+              ><svg viewBox="0 0 24 24" fill="currentColor" class="block size-8 shrink-0">
+                <path
+                  d="M12.785 16.24c-5.28 0-8.44-3.62-8.57-9.65h2.66c.088 4.42 2.05 6.29 3.6 6.68v-6.68h2.52v3.83c1.51-.16 3.1-1.88 3.63-3.83h2.51c-.4 2.4-2.12 4.12-3.35 4.83 1.23.58 3.19 2.08 3.94 4.82h-2.76c-.59-1.83-2.03-3.24-3.97-3.43v3.43h-.21z"
+                ></path></svg></a
+            ><a
+              href="https://boosty.to/heartland_rp"
+              aria-label="Boosty"
+              class="inline-flex size-11 shrink-0 items-center justify-center leading-none transition-all hover:scale-110 hover:text-accent"
+              ><svg viewBox="0 0 24 24" fill="currentColor" class="block size-8 shrink-0">
+                <path d="M13.6 2 6 13.4h4.2L7.4 22l10.6-12.6h-4.6L16.4 2h-2.8z"></path></svg></a
+            ><a
+              href="https://www.youtube.com/@Heartland_RP"
+              aria-label="YouTube"
+              class="inline-flex size-11 shrink-0 items-center justify-center leading-none transition-all hover:scale-110 hover:text-accent"
+              ><svg viewBox="0 0 24 24" fill="currentColor" class="block size-8 shrink-0">
+                <path
+                  d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2C0 8.1 0 12 0 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1c.5-1.9.5-5.8.5-5.8s0-3.9-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"
+                ></path></svg
+            ></a>
+          </div>
+        </div>
+        <div class="text-sm leading-relaxed text-muted-foreground sm:col-span-2 lg:col-span-1 lg:text-right">
+          Уникальный RolePlay сервер<br />по вселенной Red Dead Redemption 2.<br />Создай свою историю на Диком западе.
+        </div>
+      </div>
+    </footer>
+  </div>
+  <!--/$-->
+  <section
+    aria-label="Notifications alt+T"
+    tabindex="-1"
+    aria-live="polite"
+    aria-relevant="additions text"
+    aria-atomic="false"
+  ></section>
+<script>
+  window.setTimeout(() => {
+    const preloader = document.querySelector("[data-preloader]");
+    if (!preloader) return;
+    document.documentElement.style.overflow = "";
+    document.body.style.overflow = "";
+    preloader.remove();
+  }, 10000);
+</script>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
